@@ -1,0 +1,23 @@
+Using device: mps
+Comic classes: 111
+Training images: 227
+Validation images: 111
+Epoch [1/15] | Loss: 0.1735 | Train: 100.00% | Val: 72.97%
+Epoch [2/15] | Loss: 0.0525 | Train: 100.00% | Val: 73.87%
+Epoch [3/15] | Loss: 0.0256 | Train: 100.00% | Val: 78.38%
+Epoch [4/15] | Loss: 0.0153 | Train: 100.00% | Val: 76.58%
+Epoch [5/15] | Loss: 0.0124 | Train: 100.00% | Val: 78.38%
+Epoch [6/15] | Loss: 0.0135 | Train: 100.00% | Val: 76.58%
+Epoch [7/15] | Loss: 0.0086 | Train: 100.00% | Val: 78.38%
+Epoch [8/15] | Loss: 0.0070 | Train: 100.00% | Val: 79.28%
+Epoch [9/15] | Loss: 0.0051 | Train: 100.00% | Val: 78.38%
+Epoch [10/15] | Loss: 0.0059 | Train: 100.00% | Val: 78.38%
+Epoch [11/15] | Loss: 0.0035 | Train: 100.00% | Val: 80.18%
+Epoch [12/15] | Loss: 0.0044 | Train: 100.00% | Val: 78.38%
+Epoch [13/15] | Loss: 0.0051 | Train: 100.00% | Val: 76.58%
+Epoch [14/15] | Loss: 0.0078 | Train: 100.00% | Val: 79.28%
+Epoch [15/15] | Loss: 0.0039 | Train: 100.00% | Val: 82.88%
+
+Training complete
+Best validation accuracy: 82.88%
+Model saved: models/finetuned_resnet18.pth

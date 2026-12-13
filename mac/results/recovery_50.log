@@ -1,0 +1,27 @@
+Device: mps
+Pruning ratio: 50%
+Initial accuracy: 0.00%
+Epoch [1/20] | Loss: 8.4223 | Train: 16.30% | Val: 46.85%
+Epoch [2/20] | Loss: 4.2424 | Train: 78.85% | Val: 71.17%
+Epoch [3/20] | Loss: 2.3996 | Train: 95.59% | Val: 78.38%
+Epoch [4/20] | Loss: 1.6481 | Train: 96.92% | Val: 83.78%
+Epoch [5/20] | Loss: 1.1188 | Train: 98.68% | Val: 83.78%
+Epoch [6/20] | Loss: 0.9783 | Train: 99.56% | Val: 83.78%
+Epoch [7/20] | Loss: 0.7117 | Train: 99.56% | Val: 84.68%
+Epoch [8/20] | Loss: 0.5743 | Train: 100.00% | Val: 85.59%
+Epoch [9/20] | Loss: 0.4912 | Train: 100.00% | Val: 83.78%
+Epoch [10/20] | Loss: 0.4452 | Train: 100.00% | Val: 88.29%
+Epoch [11/20] | Loss: 0.3751 | Train: 100.00% | Val: 85.59%
+Epoch [12/20] | Loss: 0.3605 | Train: 100.00% | Val: 85.59%
+Epoch [13/20] | Loss: 0.3661 | Train: 99.56% | Val: 87.39%
+Epoch [14/20] | Loss: 0.3215 | Train: 99.56% | Val: 88.29%
+Epoch [15/20] | Loss: 0.2920 | Train: 100.00% | Val: 84.68%
+Epoch [16/20] | Loss: 0.3120 | Train: 100.00% | Val: 86.49%
+Epoch [17/20] | Loss: 0.2864 | Train: 100.00% | Val: 85.59%
+Epoch [18/20] | Loss: 0.3032 | Train: 100.00% | Val: 86.49%
+Epoch [19/20] | Loss: 0.2738 | Train: 100.00% | Val: 87.39%
+Epoch [20/20] | Loss: 0.2646 | Train: 100.00% | Val: 86.49%
+
+Recovery complete
+Best validation accuracy: 88.29%
+Saved: models/recovered_50.pth

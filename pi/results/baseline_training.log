@@ -1,0 +1,38 @@
+Using device: mps
+Comic classes: 111
+Training images: 227
+Validation images: 111
+Epoch [1/30] | Loss: 5.6107 | Train: 0.44% | Val: 9.91%
+Epoch [2/30] | Loss: 4.5501 | Train: 3.96% | Val: 15.32%
+Epoch [3/30] | Loss: 4.0564 | Train: 11.45% | Val: 19.82%
+Epoch [4/30] | Loss: 3.5906 | Train: 35.24% | Val: 36.94%
+Epoch [5/30] | Loss: 3.1534 | Train: 50.22% | Val: 38.74%
+Epoch [6/30] | Loss: 2.8198 | Train: 62.11% | Val: 53.15%
+Epoch [7/30] | Loss: 2.5153 | Train: 74.01% | Val: 50.45%
+Epoch [8/30] | Loss: 2.1753 | Train: 78.85% | Val: 57.66%
+Epoch [9/30] | Loss: 1.9536 | Train: 86.78% | Val: 57.66%
+Epoch [10/30] | Loss: 1.7697 | Train: 88.55% | Val: 60.36%
+Epoch [11/30] | Loss: 1.5476 | Train: 89.87% | Val: 61.26%
+Epoch [12/30] | Loss: 1.3926 | Train: 94.71% | Val: 63.96%
+Epoch [13/30] | Loss: 1.2042 | Train: 93.83% | Val: 63.06%
+Epoch [14/30] | Loss: 1.1433 | Train: 95.59% | Val: 67.57%
+Epoch [15/30] | Loss: 0.9954 | Train: 97.80% | Val: 65.77%
+Epoch [16/30] | Loss: 0.8765 | Train: 96.04% | Val: 67.57%
+Epoch [17/30] | Loss: 0.8439 | Train: 96.92% | Val: 68.47%
+Epoch [18/30] | Loss: 0.7864 | Train: 97.36% | Val: 65.77%
+Epoch [19/30] | Loss: 0.7344 | Train: 98.24% | Val: 69.37%
+Epoch [20/30] | Loss: 0.6572 | Train: 97.36% | Val: 71.17%
+Epoch [21/30] | Loss: 0.5665 | Train: 99.56% | Val: 67.57%
+Epoch [22/30] | Loss: 0.5310 | Train: 98.68% | Val: 70.27%
+Epoch [23/30] | Loss: 0.5017 | Train: 97.80% | Val: 70.27%
+Epoch [24/30] | Loss: 0.4868 | Train: 98.68% | Val: 71.17%
+Epoch [25/30] | Loss: 0.4234 | Train: 100.00% | Val: 70.27%
+Epoch [26/30] | Loss: 0.4057 | Train: 100.00% | Val: 71.17%
+Epoch [27/30] | Loss: 0.3673 | Train: 99.56% | Val: 73.87%
+Epoch [28/30] | Loss: 0.3844 | Train: 99.56% | Val: 71.17%
+Epoch [29/30] | Loss: 0.3449 | Train: 100.00% | Val: 72.97%
+Epoch [30/30] | Loss: 0.3324 | Train: 100.00% | Val: 73.87%
+
+Training complete
+Best validation accuracy: 73.87%
+Model saved: models/baseline_resnet18.pth

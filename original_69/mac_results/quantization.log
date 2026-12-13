@@ -1,0 +1,24 @@
+Calibration: 143 training images; validation: 69 images
+
+=== finetuned_resnet18 ===
+FP32: 57/69 | 82.61% | 44.84 MB
+INT8: 56/69 | 81.16% | 11.34 MB
+File-size reduction vs FP32: 74.72%
+
+=== recovered_25 ===
+FP32: 61/69 | 88.41% | 33.85 MB
+INT8: 60/69 | 86.96% | 8.58 MB
+File-size reduction vs FP32: 74.65%
+
+=== recovered_50 ===
+FP32: 61/69 | 88.41% | 22.86 MB
+INT8: 60/69 | 86.96% | 5.83 MB
+File-size reduction vs FP32: 74.51%
+
+=== recovered_75 ===
+FP32: 59/69 | 85.51% | 11.88 MB
+INT8: 59/69 | 85.51% | 3.07 MB
+File-size reduction vs FP32: 74.13%
+
+Saved models to /Users/andrewboria/ComicClassifier/models/onnx
+Saved results to /Users/andrewboria/ComicClassifier/results/quantization_results.csv

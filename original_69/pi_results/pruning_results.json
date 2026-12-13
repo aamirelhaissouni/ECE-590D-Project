@@ -1,0 +1,26 @@
+[
+  {
+    "pruning_ratio": 0,
+    "parameters": 11211909,
+    "parameter_reduction": 0,
+    "validation_accuracy": 82.6086956521739
+  },
+  {
+    "pruning_ratio": 0.25,
+    "parameters": 8464581,
+    "parameter_reduction": 24.50365945710048,
+    "validation_accuracy": 13.043478260869565
+  },
+  {
+    "pruning_ratio": 0.5,
+    "parameters": 5717253,
+    "parameter_reduction": 49.00731891420096,
+    "validation_accuracy": 2.898550724637681
+  },
+  {
+    "pruning_ratio": 0.75,
+    "parameters": 2969925,
+    "parameter_reduction": 73.51097837130145,
+    "validation_accuracy": 1.4492753623188406
+  }
+]

@@ -1,0 +1,27 @@
+
+BASELINE MODEL
+Parameters: 11,233,455
+Accuracy: 82.88%
+
+PRUNING: 25%
+Parameters: 8,486,127
+Parameter reduction: 24.46%
+Validation accuracy: 15.32%
+Accuracy change: -67.57 percentage points
+Saved: models/pruned_25.pth
+
+PRUNING: 50%
+Parameters: 5,738,799
+Parameter reduction: 48.91%
+Validation accuracy: 0.00%
+Accuracy change: -82.88 percentage points
+Saved: models/pruned_50.pth
+
+PRUNING: 75%
+Parameters: 2,991,471
+Parameter reduction: 73.37%
+Validation accuracy: 0.90%
+Accuracy change: -81.98 percentage points
+Saved: models/pruned_75.pth
+
+Structured pruning complete.
